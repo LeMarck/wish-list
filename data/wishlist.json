@@ -23,7 +23,7 @@
       "favorite": true,
       "title": "Samsung microSD Express",
       "category": "Техника",
-      "image": "./assets/samsung-microsd-express.jpg",
+      "image": "./assets/samsung-microsd-express.webp",
       "shops": [
         {
           "name": "Ozon",
@@ -36,7 +36,7 @@
       "favorite": true,
       "title": "Apple AirPods 5 with Wireless Charging Case",
       "category": "Техника",
-      "image": "./assets/airpods-5.jpg",
+      "image": "./assets/airpods-5.webp",
       "shops": [
         {
           "name": "Ozon",
@@ -48,7 +48,7 @@
       "id": "lego-technic-42232",
       "title": "LEGO Technic 42232 Koenigsegg Sadair's Spear Megacar",
       "category": "LEGO",
-      "image": "./assets/lego-42232.png",
+      "image": "./assets/lego-42232.webp",
       "shops": [
         {
           "name": "Ozon",
@@ -68,7 +68,7 @@
       "id": "lego-star-wars-75442",
       "title": "LEGO Star Wars™ 75442 Звездный истребитель N-1 Мандалорца",
       "category": "LEGO",
-      "image": "./assets/lego-75442.png",
+      "image": "./assets/lego-75442.webp",
       "shops": [
         {
           "name": "Ozon",
@@ -80,7 +80,7 @@
       "id": "stellar-blade",
       "title": "Stellar Blade",
       "category": "Игры",
-      "image": "./assets/stellar-blade.jpg",
+      "image": "./assets/stellar-blade.webp",
       "shops": [
         {
           "name": "GameStore",
@@ -92,7 +92,7 @@
       "id": "coffee-leveler-53mm",
       "title": "Разравниватель для кофе 53 мм черный",
       "category": "Для кофе",
-      "image": "./assets/coffee-leveler-53mm.png",
+      "image": "./assets/coffee-leveler-53mm.webp",
       "shops": [
         {
           "name": "Яндекс Маркет",
@@ -104,7 +104,7 @@
       "id": "ayn-odin-3-16-512",
       "title": "AYN Odin 3 16/512",
       "category": "Техника",
-      "image": "./assets/ayn-odin-3.png",
+      "image": "./assets/ayn-odin-3.webp",
       "shops": [
         {
           "name": "Ozon",
@@ -116,7 +116,7 @@
       "id": "kosmos-bani-certificate",
       "title": "Подарочный сертификат в Космос Бани",
       "category": "Впечатления",
-      "image": "./assets/kosmos-bani-certificate.png",
+      "image": "./assets/kosmos-bani-certificate.webp",
       "shops": [
         {
           "name": "Космос Бани",
@@ -128,7 +128,7 @@
       "id": "oral-b-io-ultimate-clean-black",
       "title": "Oral-B iO Ultimate Clean Black",
       "category": "Уход за собой",
-      "image": "./assets/oral-b-io-ultimate-clean-black.png",
+      "image": "./assets/oral-b-io-ultimate-clean-black.webp",
       "shops": [
         {
           "name": "Ozon",
@@ -140,7 +140,7 @@
       "id": "lego-technic-42202",
       "title": "LEGO Technic 42202 Мотоцикл Ducati Panigale V4 S",
       "category": "LEGO",
-      "image": "./assets/lego-42202.png",
+      "image": "./assets/lego-42202.webp",
       "shops": [
         {
           "name": "Яндекс Маркет",
@@ -156,7 +156,7 @@
       "id": "coffee-beans",
       "title": "Кофе в зёрнах",
       "category": "Для кофе",
-      "image": "./assets/coffee-beans.png",
+      "image": "./assets/coffee-beans.webp",
       "shops": [
         {
           "name": "The Welder Catherine",
@@ -172,7 +172,7 @@
       "id": "control-resonant",
       "title": "CONTROL Resonant",
       "category": "Игры",
-      "image": "./assets/control.jpg",
+      "image": "./assets/control.webp",
       "shops": [
         {
           "name": "GameStore",
@@ -188,7 +188,7 @@
       "id": "ghost-of-yotei-complete-edition",
       "title": "Ghost of Yotei Complete Edition",
       "category": "Игры",
-      "image": "./assets/yotei.jpg",
+      "image": "./assets/yotei.webp",
       "shops": [
         {
           "name": "GameStore",
@@ -204,7 +204,7 @@
       "id": "onimusha-way-of-the-sword",
       "title": "Onimusha Way of the Sword",
       "category": "Игры",
-      "image": "./assets/onimusha.jpg",
+      "image": "./assets/onimusha.webp",
       "shops": [
         {
           "name": "GameStore",
@@ -220,7 +220,7 @@
       "id": "lego-star-wars-75355",
       "title": "LEGO Star Wars™ 75355 Звёздный истребитель X-Wing",
       "category": "LEGO",
-      "image": "./assets/lego-75355.jpg",
+      "image": "./assets/lego-75355.webp",
       "shops": [
         {
           "name": "Ozon",
