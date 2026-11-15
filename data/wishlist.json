@@ -164,6 +164,66 @@
           "url": "https://shop.tastycoffee.ru/coffee?methods=1b"
         }
       ]
+    },
+    {
+      "id": "control-resonant",
+      "title": "CONTROL Resonant",
+      "category": "Игры",
+      "image": "./assets/control.jpg",
+      "shops": [
+        {
+          "name": "GameStore",
+          "url": "https://gamestore.ru/store/playstation_5/igry-dlya-playstation-5/control-resonant-russkie-subtitry-ps5-PPSA34547/"
+        },
+        {
+          "name": "Дискомания",
+          "url": "https://discomaniya.ru/store/igry/igry-dlya-sony-ps-5/predzakaz-control-resonant-ps5-rus-sub/"
+        }
+      ]
+    },
+    {
+      "id": "ghost-of-yotei-complete-edition",
+      "title": "Ghost of Yotei Complete Edition",
+      "category": "Игры",
+      "image": "./assets/yotei.jpg",
+      "shops": [
+        {
+          "name": "GameStore",
+          "url": "https://gamestore.ru/store/playstation_5/igry-dlya-playstation-5/ghost-of-yotei-complete-edition--prizrak-yoteya-russkaya-versiya-ps5-PPSA37848/"
+        },
+        {
+          "name": "Дискомания",
+          "url": "https://discomaniya.ru/store/igry/igry-dlya-sony-ps-5/predzakaz-ghost-of-yotei-complete-edition-ps5-rus/"
+        }
+      ]
+    },
+    {
+      "id": "onimusha-way-of-the-sword",
+      "title": "Onimusha Way of the Sword",
+      "category": "Игры",
+      "image": "./assets/onimusha.jpg",
+      "shops": [
+        {
+          "name": "GameStore",
+          "url": "https://gamestore.ru/store/playstation_5/igry-dlya-playstation-5/onimusha-way-of-the-sword-russkaya-versiya-ps5-PPSA27836/"
+        },
+        {
+          "name": "Дискомания",
+          "url": "https://discomaniya.ru/store/igry/igry-dlya-sony-ps-5/onimusha-way-of-the-sword.-lenticular-edition-ps5-rus/"
+        }
+      ]
+    },
+    {
+      "id": "lego-star-wars-75355",
+      "title": "LEGO Star Wars™ 75355 Звёздный истребитель X-Wing",
+      "category": "LEGO",
+      "image": "./assets/lego-75355.jpg",
+      "shops": [
+        {
+          "name": "Ozon",
+          "url": "https://ozon.ru/t/5DmyqvS"
+        }
+      ]
     }
   ]
 }

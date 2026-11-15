@@ -2,20 +2,24 @@
 
 Фотографии товаров сохранены локально, чтобы карточки не зависели от внешних ссылок во время просмотра. Названия и ссылки магазинов указаны пользователем.
 
-| Файл                                 | Источник                                                                                                                                                                         |
-| ------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `zelda-ocarina-of-time.webp`         | [GameMAG — обложка The Legend of Zelda: Ocarina of Time](https://gamemag.ru/news/201161/zelda-ocarina-remake-november)                                                           |
-| `samsung-microsd-express.jpg`        | Изображение упаковки Samsung microSD Express 256 ГБ из локального файла пользователя; оставлено без обработки.                                                                   |
-| `airpods-5.jpg`                      | [Apple — AirPods 5](https://www.apple.com/newsroom/2026/09/apple-introduces-airpods-5-with-best-in-class-open-ear-active-noise-cancellation/)                                    |
-| `lego-42232.png`                     | [Мир Кубиков — LEGO Technic 42232](https://mir-kubikov.ru/catalog/42232/)                                                                                                        |
-| `lego-75442.png`                     | [Мир Кубиков — LEGO Star Wars 75442](https://mir-kubikov.ru/catalog/75442/)                                                                                                      |
-| `stellar-blade.jpg`                  | [GameStore — Stellar Blade PS5](https://gamestore.ru/store/playstation_5/igry-dlya-playstation-5/stellar-blade-russkie-subtitry-ps5-ECJS00034-PPSA13197/)                        |
-| `coffee-leveler-53mm.png`            | [Изображение Яндекс Маркета, предоставленное пользователем](https://avatars.mds.yandex.net/get-mpic/12306721/2a0000018cf53329b14bfb54b24487e687b6/optimize)                      |
-| `ayn-odin-3.png`                     | [AYN — изображение, выбранное пользователем](https://www.ayntec.com/cdn/shop/files/000878ce6144c05ffac949f66b05a18b_1296x.jpg?v=1761054667). Белый фон удалён через imagegen.    |
-| `kosmos-bani-certificate.png`        | [Космос Бани — изображение сертификата](https://kosmosbaniekb.ru/wp-content/uploads/2025/12/KOSMOS_el-karty_453-260-1-2.png)                                                     |
-| `oral-b-io-ultimate-clean-black.png` | [Официальный магазин Oral-B — iO Ultimate Clean Black](https://shop.oralb.co.uk/p/oral-b-io-ultimate-clean-black-toothbrush-heads-pack-of-4-counts/13554724/)                    |
-| `lego-42202.png`                     | [Kaufland — LEGO Technic 42202 Ducati Panigale V4 S](https://www.kaufland.pl/product/507683302/)                                                                                 |
-| `coffee-beans.png`                   | [PurePNG — кофейные зёрна, иллюстрация категории](https://purepng.com/public/uploads/large/purepng.com-coffee-beanscoffee-beanscoffeestone-fruitpeaberry-1411527241519iq7rh.png) |
+| Файл                                 | Источник                                                                                                                                                                                        |
+| ------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `zelda-ocarina-of-time.webp`         | [GameMAG — обложка The Legend of Zelda: Ocarina of Time](https://gamemag.ru/news/201161/zelda-ocarina-remake-november)                                                                          |
+| `samsung-microsd-express.jpg`        | Изображение упаковки Samsung microSD Express 256 ГБ из локального файла пользователя; оставлено без обработки.                                                                                  |
+| `airpods-5.jpg`                      | [Apple — AirPods 5](https://www.apple.com/newsroom/2026/09/apple-introduces-airpods-5-with-best-in-class-open-ear-active-noise-cancellation/)                                                   |
+| `lego-42232.png`                     | [Мир Кубиков — LEGO Technic 42232](https://mir-kubikov.ru/catalog/42232/)                                                                                                                       |
+| `lego-75442.png`                     | [Мир Кубиков — LEGO Star Wars 75442](https://mir-kubikov.ru/catalog/75442/)                                                                                                                     |
+| `stellar-blade.jpg`                  | [GameStore — Stellar Blade PS5](https://gamestore.ru/store/playstation_5/igry-dlya-playstation-5/stellar-blade-russkie-subtitry-ps5-ECJS00034-PPSA13197/)                                       |
+| `coffee-leveler-53mm.png`            | [Изображение Яндекс Маркета, предоставленное пользователем](https://avatars.mds.yandex.net/get-mpic/12306721/2a0000018cf53329b14bfb54b24487e687b6/optimize)                                     |
+| `ayn-odin-3.png`                     | [AYN — изображение, выбранное пользователем](https://www.ayntec.com/cdn/shop/files/000878ce6144c05ffac949f66b05a18b_1296x.jpg?v=1761054667). Белый фон удалён через imagegen.                   |
+| `kosmos-bani-certificate.png`        | [Космос Бани — изображение сертификата](https://kosmosbaniekb.ru/wp-content/uploads/2025/12/KOSMOS_el-karty_453-260-1-2.png)                                                                    |
+| `oral-b-io-ultimate-clean-black.png` | [Официальный магазин Oral-B — iO Ultimate Clean Black](https://shop.oralb.co.uk/p/oral-b-io-ultimate-clean-black-toothbrush-heads-pack-of-4-counts/13554724/)                                   |
+| `lego-42202.png`                     | [Kaufland — LEGO Technic 42202 Ducati Panigale V4 S](https://www.kaufland.pl/product/507683302/)                                                                                                |
+| `coffee-beans.png`                   | [PurePNG — кофейные зёрна, иллюстрация категории](https://purepng.com/public/uploads/large/purepng.com-coffee-beanscoffee-beanscoffeestone-fruitpeaberry-1411527241519iq7rh.png)                |
+| `control.jpg`                        | [GameStore — CONTROL Resonant](https://gamestore.ru/store/playstation_5/igry-dlya-playstation-5/control-resonant-russkie-subtitry-ps5-PPSA34547/)                                               |
+| `yotei.jpg`                          | [GameStore — Ghost of Yotei Complete Edition](https://gamestore.ru/store/playstation_5/igry-dlya-playstation-5/ghost-of-yotei-complete-edition--prizrak-yoteya-russkaya-versiya-ps5-PPSA37848/) |
+| `onimusha.jpg`                       | [GameStore — Onimusha Way of the Sword](https://gamestore.ru/store/playstation_5/igry-dlya-playstation-5/onimusha-way-of-the-sword-russkaya-versiya-ps5-PPSA27836/)                             |
+| `lego-75355.jpg`                     | [Мир Кубиков — LEGO Star Wars 75355](https://mir-kubikov.ru/catalog/75355/)                                                                                                                     |
 
 На фотографии карты Samsung показан вариант 256 ГБ; объём карты в названии желания не указан.
 
