@@ -227,6 +227,122 @@
           "url": "https://ozon.ru/t/5DmyqvS"
         }
       ]
+    },
+    {
+      "id": "everdell-gold",
+      "title": "Эверделл: Золото долины. Делюкс-набор",
+      "category": "Настольные игры",
+      "image": "./assets/everdell-gold.webp",
+      "shops": [
+        {
+          "name": "Hobby Games",
+          "url": "https://hobbygames.ru/jeverdell-zoloto-dolini"
+        }
+      ]
+    },
+    {
+      "id": "everdell-mistwood",
+      "title": "Эверделл: Туманный лес",
+      "category": "Настольные игры",
+      "image": "./assets/everdell-mistwood.webp",
+      "shops": [
+        {
+          "name": "Hobby Games",
+          "url": "https://hobbygames.ru/jeverdell-tumannij-les"
+        }
+      ]
+    },
+    {
+      "id": "everdell-bellfaire",
+      "title": "Эверделл: Фестиваль",
+      "category": "Настольные игры",
+      "image": "./assets/everdell-bellfaire.webp",
+      "shops": [
+        {
+          "name": "Hobby Games",
+          "url": "https://hobbygames.ru/jeverdell-festival"
+        }
+      ]
+    },
+    {
+      "id": "everdell-spirecrest",
+      "title": "Эверделл: Острые хребты",
+      "category": "Настольные игры",
+      "image": "./assets/everdell-spirecrest.webp",
+      "shops": [
+        {
+          "name": "Hobby Games — обычное издание",
+          "url": "https://hobbygames.ru/jeverdell-ostrie-hrebti"
+        },
+        {
+          "name": "Hobby Games — Делюкс",
+          "url": "https://hobbygames.ru/jeverdell-ostrie-hrebti-deljuks"
+        }
+      ]
+    },
+    {
+      "id": "everdell-pearlbrook",
+      "title": "Эверделл: Жемчужный ручей",
+      "category": "Настольные игры",
+      "image": "./assets/everdell-pearlbrook.webp",
+      "shops": [
+        {
+          "name": "Hobby Games — обычное издание",
+          "url": "https://hobbygames.ru/jeverdell-zhemchuzhnij-ruchej"
+        },
+        {
+          "name": "Hobby Games — Делюкс",
+          "url": "https://hobbygames.ru/jeverdell-zhemchuzhnij-ruchej-deljuks"
+        }
+      ]
+    },
+    {
+      "id": "everdell-silverfrost",
+      "title": "Эверделл: Морозный край",
+      "category": "Настольные игры",
+      "image": "./assets/everdell-silverfrost.webp",
+      "shops": [
+        {
+          "name": "Hobby Games",
+          "url": "https://hobbygames.ru/jeverdell-moroznij-kraj"
+        }
+      ]
+    },
+    {
+      "id": "everdell-farshore",
+      "title": "Эверделл: Дальний берег",
+      "category": "Настольные игры",
+      "image": "./assets/everdell-farshore.webp",
+      "shops": [
+        {
+          "name": "Hobby Games",
+          "url": "https://hobbygames.ru/jeverdell-dalnij-bereg"
+        }
+      ]
+    },
+    {
+      "id": "cosmic-encounter-stars-aligned",
+      "title": "Набор игр «Космический контакт»: «Звёзды сошлись»",
+      "category": "Настольные игры",
+      "image": "./assets/cosmic-encounter-stars-aligned.webp",
+      "shops": [
+        {
+          "name": "Hobby Games",
+          "url": "https://hobbygames.ru/nabor-igr-zvjozdi-soshlis"
+        }
+      ]
+    },
+    {
+      "id": "nintendo-switch-2-case",
+      "title": "Чехол для Nintendo Switch 2",
+      "category": "Техника",
+      "image": "./assets/nintendo-switch-2-case.webp",
+      "shops": [
+        {
+          "name": "Ozon",
+          "url": "https://ozon.ru/t/hi9cUXN"
+        }
+      ]
     }
   ]
 }
