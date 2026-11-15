@@ -715,6 +715,9 @@ h2 {
 }
 .shop-options {
   position: absolute;
+  max-height: min(360px, 60vh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
   top: calc(100% + 8px);
   left: 0;
   right: 0;
@@ -730,6 +733,7 @@ h2 {
 }
 .shop-options .shop-link {
   min-height: 40px;
+  flex-shrink: 0;
 }
 @media (min-width: 1400px) {
   .hero {
