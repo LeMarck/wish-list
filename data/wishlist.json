@@ -3,6 +3,7 @@
   "items": [
     {
       "id": "zelda-ocarina-of-time",
+      "favorite": true,
       "title": "The Legend of Zelda: Ocarina of Time",
       "category": "Игры",
       "image": "./assets/zelda-ocarina-of-time.webp",
@@ -19,6 +20,7 @@
     },
     {
       "id": "samsung-microsd-express",
+      "favorite": true,
       "title": "Samsung microSD Express",
       "category": "Техника",
       "image": "./assets/samsung-microsd-express.jpg",
@@ -31,6 +33,7 @@
     },
     {
       "id": "apple-airpods-5",
+      "favorite": true,
       "title": "Apple AirPods 5 with Wireless Charging Case",
       "category": "Техника",
       "image": "./assets/airpods-5.jpg",
