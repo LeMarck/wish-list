@@ -45,58 +45,26 @@
       ]
     },
     {
-      "id": "lego-technic-42232",
-      "title": "LEGO Technic 42232 Koenigsegg Sadair's Spear Megacar",
-      "category": "LEGO",
-      "image": "./assets/lego-42232.webp",
+      "id": "cada-c64008w",
+      "title": "CaDA Technic C64008W Спорткар Mercedes AMG GT3 1:8",
+      "category": "CaDA",
+      "image": "./assets/cada-c64008w.webp",
+      "shops": [
+        {
+          "name": "Мир кубиков",
+          "url": "https://mir-kubikov.ru/catalog/c64008w/"
+        }
+      ]
+    },
+    {
+      "id": "nintendo-switch-2-case",
+      "title": "Чехол для Nintendo Switch 2",
+      "category": "Техника",
+      "image": "./assets/nintendo-switch-2-case.webp",
       "shops": [
         {
           "name": "Ozon",
-          "url": "https://ozon.ru/t/3QPiRhA"
-        },
-        {
-          "name": "Яндекс Маркет",
-          "url": "https://market.yandex.ru/cc/BXJ5EX"
-        },
-        {
-          "name": "Мир Кубиков",
-          "url": "https://mir-kubikov.ru/catalog/42232/"
-        }
-      ]
-    },
-    {
-      "id": "lego-star-wars-75442",
-      "title": "LEGO Star Wars™ 75442 Звездный истребитель N-1 Мандалорца",
-      "category": "LEGO",
-      "image": "./assets/lego-75442.webp",
-      "shops": [
-        {
-          "name": "Ozon",
-          "url": "https://ozon.ru/t/l1RfJqT"
-        }
-      ]
-    },
-    {
-      "id": "stellar-blade",
-      "title": "Stellar Blade",
-      "category": "Игры",
-      "image": "./assets/stellar-blade.webp",
-      "shops": [
-        {
-          "name": "GameStore",
-          "url": "https://gamestore.ru/store/playstation_5/igry-dlya-playstation-5/stellar-blade-russkie-subtitry-ps5-ECJS00034-PPSA13197/"
-        }
-      ]
-    },
-    {
-      "id": "coffee-leveler-53mm",
-      "title": "Разравниватель для кофе 53 мм черный",
-      "category": "Для кофе",
-      "image": "./assets/coffee-leveler-53mm.webp",
-      "shops": [
-        {
-          "name": "Яндекс Маркет",
-          "url": "https://market.yandex.ru/cc/BXHpxK"
+          "url": "https://ozon.ru/t/hi9cUXN"
         }
       ]
     },
@@ -109,94 +77,6 @@
         {
           "name": "Ozon",
           "url": "https://ozon.ru/t/3QPXAnd"
-        }
-      ]
-    },
-    {
-      "id": "kosmos-bani-certificate",
-      "title": "Подарочный сертификат в Космос Бани",
-      "category": "Впечатления",
-      "image": "./assets/kosmos-bani-certificate.webp",
-      "shops": [
-        {
-          "name": "Космос Бани",
-          "url": "https://kosmosbaniekb.ru/sertifikaty/"
-        }
-      ]
-    },
-    {
-      "id": "oral-b-io-ultimate-clean-black",
-      "title": "Oral-B iO Ultimate Clean Black",
-      "category": "Уход за собой",
-      "image": "./assets/oral-b-io-ultimate-clean-black.webp",
-      "shops": [
-        {
-          "name": "Ozon",
-          "url": "https://ozon.ru/t/D48NWXh"
-        }
-      ]
-    },
-    {
-      "id": "lego-technic-42202",
-      "title": "LEGO Technic 42202 Мотоцикл Ducati Panigale V4 S",
-      "category": "LEGO",
-      "image": "./assets/lego-42202.webp",
-      "shops": [
-        {
-          "name": "Яндекс Маркет",
-          "url": "https://market.yandex.ru/cc/BXdtbj"
-        },
-        {
-          "name": "Ozon",
-          "url": "https://ozon.ru/t/6legpKA"
-        }
-      ]
-    },
-    {
-      "id": "coffee-beans",
-      "title": "Кофе в зёрнах",
-      "category": "Для кофе",
-      "image": "./assets/coffee-beans.webp",
-      "shops": [
-        {
-          "name": "The Welder Catherine",
-          "url": "https://theweldercatherine.ru/catalog/dlya_espresso/"
-        },
-        {
-          "name": "Tasty Coffee",
-          "url": "https://shop.tastycoffee.ru/coffee?methods=1b"
-        }
-      ]
-    },
-    {
-      "id": "control-resonant",
-      "title": "CONTROL Resonant",
-      "category": "Игры",
-      "image": "./assets/control.webp",
-      "shops": [
-        {
-          "name": "GameStore",
-          "url": "https://gamestore.ru/store/playstation_5/igry-dlya-playstation-5/control-resonant-russkie-subtitry-ps5-PPSA34547/"
-        },
-        {
-          "name": "Дискомания",
-          "url": "https://discomaniya.ru/store/igry/igry-dlya-sony-ps-5/predzakaz-control-resonant-ps5-rus-sub/"
-        }
-      ]
-    },
-    {
-      "id": "ghost-of-yotei-complete-edition",
-      "title": "Ghost of Yotei Complete Edition",
-      "category": "Игры",
-      "image": "./assets/yotei.webp",
-      "shops": [
-        {
-          "name": "GameStore",
-          "url": "https://gamestore.ru/store/playstation_5/igry-dlya-playstation-5/ghost-of-yotei-complete-edition--prizrak-yoteya-russkaya-versiya-ps5-PPSA37848/"
-        },
-        {
-          "name": "Дискомания",
-          "url": "https://discomaniya.ru/store/igry/igry-dlya-sony-ps-5/predzakaz-ghost-of-yotei-complete-edition-ps5-rus/"
         }
       ]
     },
@@ -225,6 +105,182 @@
         {
           "name": "Ozon",
           "url": "https://ozon.ru/t/5DmyqvS"
+        }
+      ]
+    },
+    {
+      "id": "lego-technic-42202",
+      "title": "LEGO Technic 42202 Мотоцикл Ducati Panigale V4 S",
+      "category": "LEGO",
+      "image": "./assets/lego-42202.webp",
+      "shops": [
+        {
+          "name": "Яндекс Маркет",
+          "url": "https://market.yandex.ru/cc/BXdtbj"
+        },
+        {
+          "name": "Ozon",
+          "url": "https://ozon.ru/t/6legpKA"
+        }
+      ]
+    },
+    {
+      "id": "ghost-of-yotei-complete-edition",
+      "title": "Ghost of Yotei Complete Edition",
+      "category": "Игры",
+      "image": "./assets/yotei.webp",
+      "shops": [
+        {
+          "name": "GameStore",
+          "url": "https://gamestore.ru/store/playstation_5/igry-dlya-playstation-5/ghost-of-yotei-complete-edition--prizrak-yoteya-russkaya-versiya-ps5-PPSA37848/"
+        },
+        {
+          "name": "Дискомания",
+          "url": "https://discomaniya.ru/store/igry/igry-dlya-sony-ps-5/predzakaz-ghost-of-yotei-complete-edition-ps5-rus/"
+        }
+      ]
+    },
+    {
+      "id": "cada-c61503w",
+      "title": "CaDA C61503W Гиперкар Mercedes-AMG ONE",
+      "category": "CaDA",
+      "image": "./assets/cada-c61503w.webp",
+      "shops": [
+        {
+          "name": "Мир кубиков",
+          "url": "https://mir-kubikov.ru/catalog/c61503w/"
+        }
+      ]
+    },
+    {
+      "id": "coffee-beans",
+      "title": "Кофе в зёрнах",
+      "category": "Для кофе",
+      "image": "./assets/coffee-beans.webp",
+      "shops": [
+        {
+          "name": "The Welder Catherine",
+          "url": "https://theweldercatherine.ru/catalog/dlya_espresso/"
+        },
+        {
+          "name": "Tasty Coffee",
+          "url": "https://shop.tastycoffee.ru/coffee?methods=1b"
+        }
+      ]
+    },
+    {
+      "id": "oral-b-io-ultimate-clean-black",
+      "title": "Oral-B iO Ultimate Clean Black",
+      "category": "Уход за собой",
+      "image": "./assets/oral-b-io-ultimate-clean-black.webp",
+      "shops": [
+        {
+          "name": "Ozon",
+          "url": "https://ozon.ru/t/D48NWXh"
+        }
+      ]
+    },
+    {
+      "id": "kosmos-bani-certificate",
+      "title": "Подарочный сертификат в Космос Бани",
+      "category": "Впечатления",
+      "image": "./assets/kosmos-bani-certificate.webp",
+      "shops": [
+        {
+          "name": "Космос Бани",
+          "url": "https://kosmosbaniekb.ru/sertifikaty/"
+        }
+      ]
+    },
+    {
+      "id": "lego-star-wars-75442",
+      "title": "LEGO Star Wars™ 75442 Звездный истребитель N-1 Мандалорца",
+      "category": "LEGO",
+      "image": "./assets/lego-75442.webp",
+      "shops": [
+        {
+          "name": "Ozon",
+          "url": "https://ozon.ru/t/l1RfJqT"
+        }
+      ]
+    },
+    {
+      "id": "lego-star-wars-75331",
+      "title": "Конструктор LEGO 75331 Лезвие бритвы",
+      "category": "LEGO",
+      "image": "./assets/lego-75331.webp",
+      "shops": [
+        {
+          "name": "Ozon",
+          "url": "https://ozon.ru/t/fBEaKmE"
+        },
+        {
+          "name": "Яндекс Маркет",
+          "url": "https://market.yandex.ru/cc/Ba72ai"
+        }
+      ]
+    },
+    {
+      "id": "lego-star-wars-75309",
+      "title": "LEGO Star Wars 75309 Боевой корабль Республики",
+      "category": "LEGO",
+      "image": "./assets/lego-75309.webp",
+      "shops": [
+        {
+          "name": "Ozon",
+          "url": "https://ozon.ru/t/pHJCwEA"
+        },
+        {
+          "name": "Яндекс Маркет",
+          "url": "https://market.yandex.ru/cc/Ba723i"
+        }
+      ]
+    },
+    {
+      "id": "lego-technic-42232",
+      "title": "LEGO Technic 42232 Koenigsegg Sadair's Spear Megacar",
+      "category": "LEGO",
+      "image": "./assets/lego-42232.webp",
+      "shops": [
+        {
+          "name": "Ozon",
+          "url": "https://ozon.ru/t/3QPiRhA"
+        },
+        {
+          "name": "Яндекс Маркет",
+          "url": "https://market.yandex.ru/cc/BXJ5EX"
+        },
+        {
+          "name": "Мир Кубиков",
+          "url": "https://mir-kubikov.ru/catalog/42232/"
+        }
+      ]
+    },
+    {
+      "id": "cosmic-encounter-stars-aligned",
+      "title": "Космический контакт",
+      "category": "Настольные игры",
+      "image": "./assets/cosmic-encounter-stars-aligned.webp",
+      "shops": [
+        {
+          "name": "Базовая игра — Hobby Games",
+          "url": "https://hobbygames.ru/kosmicheskij-kontakt"
+        },
+        {
+          "name": "Набор «Звёзды сошлись» — Hobby Games",
+          "url": "https://hobbygames.ru/nabor-igr-zvjozdi-soshlis"
+        }
+      ]
+    },
+    {
+      "id": "stellar-blade",
+      "title": "Stellar Blade",
+      "category": "Игры",
+      "image": "./assets/stellar-blade.webp",
+      "shops": [
+        {
+          "name": "GameStore",
+          "url": "https://gamestore.ru/store/playstation_5/igry-dlya-playstation-5/stellar-blade-russkie-subtitry-ps5-ECJS00034-PPSA13197/"
         }
       ]
     },
@@ -273,30 +329,54 @@
       ]
     },
     {
-      "id": "cosmic-encounter-stars-aligned",
-      "title": "Космический контакт",
-      "category": "Настольные игры",
-      "image": "./assets/cosmic-encounter-stars-aligned.webp",
+      "id": "cada-c61515",
+      "title": "CaDA C61515 Audi RS 6 Avant",
+      "category": "CaDA",
+      "image": "./assets/cada-c61515.webp",
       "shops": [
         {
-          "name": "Базовая игра — Hobby Games",
-          "url": "https://hobbygames.ru/kosmicheskij-kontakt"
-        },
-        {
-          "name": "Набор «Звёзды сошлись» — Hobby Games",
-          "url": "https://hobbygames.ru/nabor-igr-zvjozdi-soshlis"
+          "name": "Ozon",
+          "url": "https://ozon.ru/t/8MHRZH6"
         }
       ]
     },
     {
-      "id": "nintendo-switch-2-case",
-      "title": "Чехол для Nintendo Switch 2",
-      "category": "Техника",
-      "image": "./assets/nintendo-switch-2-case.webp",
+      "id": "cada-c61511w",
+      "title": "CaDA C61511W Спорткар Lotus Exige Cup 430 1:8",
+      "category": "CaDA",
+      "image": "./assets/cada-c61511w.webp",
       "shops": [
         {
-          "name": "Ozon",
-          "url": "https://ozon.ru/t/hi9cUXN"
+          "name": "Мир кубиков",
+          "url": "https://mir-kubikov.ru/catalog/c61511w/"
+        }
+      ]
+    },
+    {
+      "id": "control-resonant",
+      "title": "CONTROL Resonant",
+      "category": "Игры",
+      "image": "./assets/control.webp",
+      "shops": [
+        {
+          "name": "GameStore",
+          "url": "https://gamestore.ru/store/playstation_5/igry-dlya-playstation-5/control-resonant-russkie-subtitry-ps5-PPSA34547/"
+        },
+        {
+          "name": "Дискомания",
+          "url": "https://discomaniya.ru/store/igry/igry-dlya-sony-ps-5/predzakaz-control-resonant-ps5-rus-sub/"
+        }
+      ]
+    },
+    {
+      "id": "coffee-leveler-53mm",
+      "title": "Разравниватель для кофе 53 мм черный",
+      "category": "Для кофе",
+      "image": "./assets/coffee-leveler-53mm.webp",
+      "shops": [
+        {
+          "name": "Яндекс Маркет",
+          "url": "https://market.yandex.ru/cc/BXHpxK"
         }
       ]
     }
