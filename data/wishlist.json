@@ -165,6 +165,19 @@
       ]
     },
     {
+      "id": "niti-orlan",
+      "title": "Футболка мужская «Космос» Черный Орлан",
+      "description": "Размер M",
+      "category": "Одежда",
+      "image": "./assets/niti-orlan.webp",
+      "shops": [
+        {
+          "name": "[NITI] NITI",
+          "url": "https://niti-niti.ru/men_tshirts/tproduct/482245282423-futbolka-muzhskaya-kosmos-chernii-orlan"
+        }
+      ]
+    },
+    {
       "id": "coffee-beans",
       "title": "Кофе в зёрнах",
       "category": "Для кофе",
@@ -273,6 +286,19 @@
         {
           "name": "Яндекс Маркет",
           "url": "https://market.yandex.ru/cc/Ba723i"
+        }
+      ]
+    },
+    {
+      "id": "niti-buran",
+      "title": "Футболка мужская оверсайз Нюд Буран",
+      "description": "Размер M",
+      "category": "Одежда",
+      "image": "./assets/niti-buran.webp",
+      "shops": [
+        {
+          "name": "[NITI] NITI",
+          "url": "https://niti-niti.ru/men_tshirts/tproduct/666058331702-futbolka-muzhskaya-oversaiz-nyud-buran"
         }
       ]
     },
