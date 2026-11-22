@@ -153,6 +153,18 @@
       ]
     },
     {
+      "id": "lego-super-mario-72037",
+      "title": "LEGO Super Mario 72037 Mario Kart",
+      "category": "LEGO",
+      "image": "./assets/lego-72037.webp",
+      "shops": [
+        {
+          "name": "Яндекс Маркет",
+          "url": "https://market.yandex.ru/cc/BdTtZp"
+        }
+      ]
+    },
+    {
       "id": "coffee-beans",
       "title": "Кофе в зёрнах",
       "category": "Для кофе",
@@ -165,6 +177,34 @@
         {
           "name": "Tasty Coffee",
           "url": "https://shop.tastycoffee.ru/coffee?methods=1b"
+        }
+      ]
+    },
+    {
+      "id": "lego-icons-10356",
+      "title": "Конструктор LEGO Icons 10356 Star Trek: U.S.S. Enterprise NCC-1701-D",
+      "category": "LEGO",
+      "image": "./assets/lego-10356.webp",
+      "shops": [
+        {
+          "name": "Яндекс Маркет — вариант 1",
+          "url": "https://market.yandex.ru/cc/BdTwxz"
+        },
+        {
+          "name": "Яндекс Маркет — вариант 2",
+          "url": "https://market.yandex.ru/cc/BdTxsp"
+        }
+      ]
+    },
+    {
+      "id": "lego-star-wars-75417",
+      "title": "LEGO Star Wars 75417 Шагающая машина AT-ST",
+      "category": "LEGO",
+      "image": "./assets/lego-75417.webp",
+      "shops": [
+        {
+          "name": "Ozon",
+          "url": "https://ozon.ru/t/d1QY4J3"
         }
       ]
     },
