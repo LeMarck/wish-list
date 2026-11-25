@@ -10,11 +10,7 @@
       "shops": [
         {
           "name": "Avito",
-          "url": "https://www.avito.ru/moskva/igry_pristavki_i_programmy/novaya_the_legend_of_zelda_ocarina_of_time_dlya_ns2_8606863536"
-        },
-        {
-          "name": "Avito",
-          "url": "https://www.avito.ru/moskva/igry_pristavki_i_programmy/the_legend_of_zelda_ocarina_of_time_ns2_v_nalichii_8359987366"
+          "url": "https://www.avito.ru/moskva/igry_pristavki_i_programmy/zelda_ocarina_of_time_switch_2_limited_cover_8472747383"
         }
       ]
     },
@@ -65,6 +61,19 @@
         {
           "name": "Ozon",
           "url": "https://ozon.ru/t/hi9cUXN"
+        }
+      ]
+    },
+    {
+      "id": "solvie-protein-cookies",
+      "title": "Протеиновое печенье без сахара Solvie",
+      "description": "Ассорти, 8 шт. по 60 г",
+      "category": "Еда",
+      "image": "./assets/solvie-protein-cookies.webp",
+      "shops": [
+        {
+          "name": "Яндекс Маркет",
+          "url": "https://market.yandex.ru/cc/Beqwec"
         }
       ]
     },
@@ -347,6 +356,18 @@
         {
           "name": "GameStore",
           "url": "https://gamestore.ru/store/playstation_5/igry-dlya-playstation-5/stellar-blade-russkie-subtitry-ps5-ECJS00034-PPSA13197/"
+        }
+      ]
+    },
+    {
+      "id": "raketa-big-zero-0341",
+      "title": "Часы Ракета «Big Zero»",
+      "category": "Аксессуары",
+      "image": "./assets/raketa-big-zero-0341.webp",
+      "shops": [
+        {
+          "name": "Ракета",
+          "url": "https://raketa.com/product/big-zero-black-0341"
         }
       ]
     },
