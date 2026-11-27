@@ -9,8 +9,12 @@
       "image": "./assets/zelda-ocarina-of-time.webp",
       "shops": [
         {
-          "name": "Avito",
+          "name": "Avito — Москва",
           "url": "https://www.avito.ru/moskva/igry_pristavki_i_programmy/zelda_ocarina_of_time_switch_2_limited_cover_8472747383"
+        },
+        {
+          "name": "Avito — Санкт-Петербург",
+          "url": "https://www.avito.ru/sankt-peterburg/igry_pristavki_i_programmy/the_legend_of_zelda_ocarina_of_time_foil_ns2_8531583843"
         }
       ]
     },
@@ -23,7 +27,7 @@
       "shops": [
         {
           "name": "Ozon",
-          "url": "https://ozon.ru/t/tPLjGaT"
+          "url": "https://ozon.ru/t/VTT38qT"
         }
       ]
     },
@@ -43,12 +47,16 @@
     {
       "id": "cada-c64008w",
       "title": "CaDA Technic C64008W Спорткар Mercedes AMG GT3 1:8",
-      "category": "CaDA",
+      "category": "Конструкторы",
       "image": "./assets/cada-c64008w.webp",
       "shops": [
         {
           "name": "Мир кубиков",
           "url": "https://mir-kubikov.ru/catalog/c64008w/"
+        },
+        {
+          "name": "Ozon",
+          "url": "https://ozon.ru/t/iccOcQF"
         }
       ]
     },
@@ -68,7 +76,7 @@
       "id": "solvie-protein-cookies",
       "title": "Протеиновое печенье без сахара Solvie",
       "description": "Ассорти, 8 шт. по 60 г",
-      "category": "Еда",
+      "category": "Еда и кофе",
       "image": "./assets/solvie-protein-cookies.webp",
       "shops": [
         {
@@ -108,7 +116,7 @@
     {
       "id": "lego-star-wars-75355",
       "title": "LEGO Star Wars™ 75355 Звёздный истребитель X-Wing",
-      "category": "LEGO",
+      "category": "Конструкторы",
       "image": "./assets/lego-75355.webp",
       "shops": [
         {
@@ -120,7 +128,7 @@
     {
       "id": "lego-technic-42202",
       "title": "LEGO Technic 42202 Мотоцикл Ducati Panigale V4 S",
-      "category": "LEGO",
+      "category": "Конструкторы",
       "image": "./assets/lego-42202.webp",
       "shops": [
         {
@@ -152,19 +160,23 @@
     {
       "id": "cada-c61503w",
       "title": "CaDA C61503W Гиперкар Mercedes-AMG ONE",
-      "category": "CaDA",
+      "category": "Конструкторы",
       "image": "./assets/cada-c61503w.webp",
       "shops": [
         {
           "name": "Мир кубиков",
           "url": "https://mir-kubikov.ru/catalog/c61503w/"
+        },
+        {
+          "name": "Ozon",
+          "url": "https://ozon.ru/t/d11p7jv"
         }
       ]
     },
     {
       "id": "lego-super-mario-72037",
       "title": "LEGO Super Mario 72037 Mario Kart",
-      "category": "LEGO",
+      "category": "Конструкторы",
       "image": "./assets/lego-72037.webp",
       "shops": [
         {
@@ -177,7 +189,7 @@
       "id": "niti-orlan",
       "title": "Футболка мужская «Космос» Черный Орлан",
       "description": "Размер M",
-      "category": "Одежда",
+      "category": "Одежда и аксессуары",
       "image": "./assets/niti-orlan.webp",
       "shops": [
         {
@@ -189,7 +201,7 @@
     {
       "id": "coffee-beans",
       "title": "Кофе в зёрнах",
-      "category": "Для кофе",
+      "category": "Еда и кофе",
       "image": "./assets/coffee-beans.webp",
       "shops": [
         {
@@ -205,7 +217,7 @@
     {
       "id": "lego-icons-10356",
       "title": "Конструктор LEGO Icons 10356 Star Trek: U.S.S. Enterprise NCC-1701-D",
-      "category": "LEGO",
+      "category": "Конструкторы",
       "image": "./assets/lego-10356.webp",
       "shops": [
         {
@@ -221,7 +233,7 @@
     {
       "id": "lego-star-wars-75417",
       "title": "LEGO Star Wars 75417 Шагающая машина AT-ST",
-      "category": "LEGO",
+      "category": "Конструкторы",
       "image": "./assets/lego-75417.webp",
       "shops": [
         {
@@ -233,7 +245,7 @@
     {
       "id": "oral-b-io-ultimate-clean-black",
       "title": "Oral-B iO Ultimate Clean Black",
-      "category": "Уход за собой",
+      "category": "Уход и отдых",
       "image": "./assets/oral-b-io-ultimate-clean-black.webp",
       "shops": [
         {
@@ -245,7 +257,7 @@
     {
       "id": "kosmos-bani-certificate",
       "title": "Подарочный сертификат в Космос Бани",
-      "category": "Впечатления",
+      "category": "Уход и отдых",
       "image": "./assets/kosmos-bani-certificate.webp",
       "shops": [
         {
@@ -257,7 +269,7 @@
     {
       "id": "lego-star-wars-75442",
       "title": "LEGO Star Wars™ 75442 Звездный истребитель N-1 Мандалорца",
-      "category": "LEGO",
+      "category": "Конструкторы",
       "image": "./assets/lego-75442.webp",
       "shops": [
         {
@@ -269,7 +281,7 @@
     {
       "id": "lego-star-wars-75331",
       "title": "Конструктор LEGO 75331 Лезвие бритвы",
-      "category": "LEGO",
+      "category": "Конструкторы",
       "image": "./assets/lego-75331.webp",
       "shops": [
         {
@@ -285,7 +297,7 @@
     {
       "id": "lego-star-wars-75309",
       "title": "LEGO Star Wars 75309 Боевой корабль Республики",
-      "category": "LEGO",
+      "category": "Конструкторы",
       "image": "./assets/lego-75309.webp",
       "shops": [
         {
@@ -302,7 +314,7 @@
       "id": "niti-buran",
       "title": "Футболка мужская оверсайз Нюд Буран",
       "description": "Размер M",
-      "category": "Одежда",
+      "category": "Одежда и аксессуары",
       "image": "./assets/niti-buran.webp",
       "shops": [
         {
@@ -314,7 +326,7 @@
     {
       "id": "lego-technic-42232",
       "title": "LEGO Technic 42232 Koenigsegg Sadair's Spear Megacar",
-      "category": "LEGO",
+      "category": "Конструкторы",
       "image": "./assets/lego-42232.webp",
       "shops": [
         {
@@ -334,7 +346,7 @@
     {
       "id": "cosmic-encounter-stars-aligned",
       "title": "Космический контакт",
-      "category": "Настольные игры",
+      "category": "Игры",
       "image": "./assets/cosmic-encounter-stars-aligned.webp",
       "shops": [
         {
@@ -362,7 +374,7 @@
     {
       "id": "raketa-big-zero-0341",
       "title": "Часы Ракета «Big Zero»",
-      "category": "Аксессуары",
+      "category": "Одежда и аксессуары",
       "image": "./assets/raketa-big-zero-0341.webp",
       "shops": [
         {
@@ -374,7 +386,7 @@
     {
       "id": "everdell",
       "title": "Дополнения для Эверделл",
-      "category": "Настольные игры",
+      "category": "Игры",
       "image": "./assets/everdell-mistwood.webp",
       "shops": [
         {
@@ -418,19 +430,19 @@
     {
       "id": "cada-c61515",
       "title": "CaDA C61515 Audi RS 6 Avant",
-      "category": "CaDA",
+      "category": "Конструкторы",
       "image": "./assets/cada-c61515.webp",
       "shops": [
         {
           "name": "Ozon",
-          "url": "https://ozon.ru/t/8MHRZH6"
+          "url": "https://ozon.ru/t/hWWTYtw"
         }
       ]
     },
     {
       "id": "cada-c61511w",
       "title": "CaDA C61511W Спорткар Lotus Exige Cup 430 1:8",
-      "category": "CaDA",
+      "category": "Конструкторы",
       "image": "./assets/cada-c61511w.webp",
       "shops": [
         {
@@ -458,7 +470,7 @@
     {
       "id": "coffee-leveler-53mm",
       "title": "Разравниватель для кофе 53 мм черный",
-      "category": "Для кофе",
+      "category": "Еда и кофе",
       "image": "./assets/coffee-leveler-53mm.webp",
       "shops": [
         {
