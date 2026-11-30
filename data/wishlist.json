@@ -98,6 +98,18 @@
       ]
     },
     {
+      "id": "ayn-odin-3-portal",
+      "title": "AYN Odin 3 Portal",
+      "category": "Техника",
+      "image": "./assets/ayn-odin-3-portal.webp",
+      "shops": [
+        {
+          "name": "AliExpress",
+          "url": "https://ali.click/o0mvs13"
+        }
+      ]
+    },
+    {
       "id": "onimusha-way-of-the-sword",
       "title": "Onimusha Way of the Sword",
       "category": "Игры",
